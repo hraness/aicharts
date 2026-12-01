@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01T07:02:06Z",
+  "updatedAt": "2026-12-01T11:57:29Z",
   "snapshotDate": "2026-12-01",
   "sources": [
     {
@@ -1618,9 +1618,9 @@
       "supersededOn": "2026-09-22",
       "announcementUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
       "pricing": {
-        "inputPer1M": 4,
-        "outputPer1M": 20,
-        "cachedInputPer1M": 0.4,
+        "inputPer1M": 5,
+        "outputPer1M": 30,
+        "cachedInputPer1M": 0.5,
         "maxInputTokens": 922000
       },
       "terminalBench": {
