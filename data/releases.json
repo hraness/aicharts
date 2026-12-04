@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01T11:57:29Z",
-  "snapshotDate": "2026-12-01",
+  "updatedAt": "2026-12-04T16:27:44Z",
+  "snapshotDate": "2026-12-04",
   "sources": [
     {
       "id": "terminal-bench",
@@ -33,10 +33,10 @@
     {
       "id": "gamebench-2",
       "name": "DuelLab GameBench 2",
-      "url": "https://benchmarks.duellab.org/releases/gb2-20261124-ddeb638de3d9/",
+      "url": "https://benchmarks.duellab.org/releases/gb2-20261204-10f0634c8a75/",
       "license": "CC-BY-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "attribution": "DuelLab, GameBench 2 public release gb2-20261124-ddeb638de3d9. aicharts selected rows with complete scores and costs, matched model IDs and normalized effort labels.",
+      "attribution": "DuelLab, GameBench 2 public release gb2-20261204-10f0634c8a75. aicharts selected rows with complete scores and costs, matched model IDs and normalized effort labels.",
       "covers": "Reasoning settings, relative scores and mean API costs per generated player program across eight strategy games."
     }
   ],
@@ -99,19 +99,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 83.7764295975712,
+          "score": 83.81118313723849,
           "costPerProgramUsd": 0.18819824999999998,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 92.56927909267468,
+          "score": 92.57157234987456,
           "costPerProgramUsd": 0.409414125,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 98.01598825187365,
+          "score": 98.00077171514447,
           "costPerProgramUsd": 1.8576172499999999,
           "costBasis": "Standard list-price estimate"
         }
@@ -175,19 +175,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 90.71514663055669,
+          "score": 90.78002612144368,
           "costPerProgramUsd": 0.15296900000000002,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 92.87653893913503,
+          "score": 92.85354877188925,
           "costPerProgramUsd": 0.22132,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 97.24684315242018,
+          "score": 97.2484619792735,
           "costPerProgramUsd": 0.678774,
           "costBasis": "Standard list-price estimate"
         }
@@ -251,19 +251,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 86.5297785154989,
+          "score": 86.57881023407757,
           "costPerProgramUsd": 0.05140225,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 93.47244760512392,
+          "score": 93.47662931708358,
           "costPerProgramUsd": 0.09717475,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 94.41773698050393,
+          "score": 94.38304155524533,
           "costPerProgramUsd": 0.19944099999999998,
           "costBasis": "Standard list-price estimate"
         }
@@ -320,13 +320,13 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 57.687549411294846,
+          "score": 57.75559311028846,
           "costPerProgramUsd": 0.0554655,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 79.80574817398342,
+          "score": 79.72664872958788,
           "costPerProgramUsd": 0.128996625,
           "costBasis": "Standard list-price estimate"
         }
@@ -383,19 +383,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 91.69287935386632,
+          "score": 91.67995500837216,
           "costPerProgramUsd": 0.468819,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 93.93541211823536,
+          "score": 93.9975657536488,
           "costPerProgramUsd": 0.648709,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 99.39587783507034,
+          "score": 99.40322505979844,
           "costPerProgramUsd": 4.579015,
           "costBasis": "Standard list-price estimate"
         }
@@ -452,13 +452,13 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 85.56303344376558,
+          "score": 85.6272493855486,
           "costPerProgramUsd": 0.16463,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "high",
-          "score": 94.86551219403093,
+          "score": 94.86454037348221,
           "costPerProgramUsd": 0.79900425,
           "costBasis": "Standard list-price estimate"
         }
@@ -522,19 +522,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 79.13779449754057,
+          "score": 79.30804963082086,
           "costPerProgramUsd": 0.026974875000000002,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 78.4690093390568,
+          "score": 78.50190055284304,
           "costPerProgramUsd": 0.03952675,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 85.82262209818126,
+          "score": 85.92704548632244,
           "costPerProgramUsd": 0.10675300000000001,
           "costBasis": "Standard list-price estimate"
         }
@@ -598,19 +598,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 36.69383475103366,
+          "score": 36.704329403983124,
           "costPerProgramUsd": 0.0031203999999999997,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 56.2744045326367,
+          "score": 56.34413573574407,
           "costPerProgramUsd": 0.0119476,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 74.91016662802691,
+          "score": 74.90375651604364,
           "costPerProgramUsd": 0.046909768750000004,
           "costBasis": "Standard list-price estimate"
         }
@@ -674,19 +674,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 78.86804515790223,
+          "score": 78.89196542948507,
           "costPerProgramUsd": 0.08425525,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 76.318921530965,
+          "score": 76.30446390190954,
           "costPerProgramUsd": 0.09679175,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "high",
-          "score": 89.17934743138912,
+          "score": 89.17478132429169,
           "costPerProgramUsd": 0.440512,
           "costBasis": "Standard list-price estimate"
         }
@@ -750,19 +750,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 76.8247921363498,
+          "score": 76.7689398784309,
           "costPerProgramUsd": 0.0485635,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 86.21157620201707,
+          "score": 86.16119602974467,
           "costPerProgramUsd": 0.084337375,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 91.76769916288536,
+          "score": 91.76485803199746,
           "costPerProgramUsd": 0.2665285,
           "costBasis": "Standard list-price estimate"
         }
@@ -826,19 +826,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 39.64805065499928,
+          "score": 39.720769870215626,
           "costPerProgramUsd": 0.040937249999999994,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 49.82785188026643,
+          "score": 49.819208024408695,
           "costPerProgramUsd": 0.06079725,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 91.89873524706817,
+          "score": 91.90154914696063,
           "costPerProgramUsd": 0.54817025,
           "costBasis": "Standard list-price estimate"
         }
@@ -909,19 +909,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 76.65000132255639,
+          "score": 76.65908289030628,
           "costPerProgramUsd": 0.11677924999999999,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 91.0904931061529,
+          "score": 91.14272218925106,
           "costPerProgramUsd": 0.33381875,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 94.98918829206848,
+          "score": 95.00775128467554,
           "costPerProgramUsd": 1.98688675,
           "costBasis": "Standard list-price estimate"
         }
@@ -985,19 +985,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 64.72967194805804,
+          "score": 64.7817041501976,
           "costPerProgramUsd": 0.043196000000000005,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 75.27438861025318,
+          "score": 75.33032859884149,
           "costPerProgramUsd": 0.07831456249999999,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 79.00089246094558,
+          "score": 79.13447778308819,
           "costPerProgramUsd": 0.20679475000000003,
           "costBasis": "Standard list-price estimate"
         }
@@ -1061,19 +1061,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 45.32362631536465,
+          "score": 45.49917683722962,
           "costPerProgramUsd": 0.0031813812500000004,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 41.79322162817845,
+          "score": 42.0151530201324,
           "costPerProgramUsd": 0.0038361124999999998,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 55.70143575103077,
+          "score": 55.77299498398329,
           "costPerProgramUsd": 0.0117399875,
           "costBasis": "Standard list-price estimate"
         }
@@ -1127,19 +1127,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 83.61264697193775,
+          "score": 83.62879696473011,
           "costPerProgramUsd": 0.23918625000000002,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 88.46984136992134,
+          "score": 88.51736014935716,
           "costPerProgramUsd": 0.4090425,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 94.13545440272691,
+          "score": 94.18066698273918,
           "costPerProgramUsd": 1.30343,
           "costBasis": "Standard list-price estimate"
         }
@@ -1203,19 +1203,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 53.173648319492884,
+          "score": 53.314066025971165,
           "costPerProgramUsd": 0.031941679879238995,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 59.56969288937301,
+          "score": 59.604989182876494,
           "costPerProgramUsd": 0.07182689102312519,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "high",
-          "score": 63.98675289037836,
+          "score": 63.95509954655596,
           "costPerProgramUsd": 0.14318721034763582,
           "costBasis": "Standard list-price estimate"
         }
@@ -1279,19 +1279,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 84.51262306773086,
+          "score": 84.6108657398196,
           "costPerProgramUsd": 0.7923815012907612,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 82.60012137680683,
+          "score": 82.58362756841535,
           "costPerProgramUsd": 1.1541937045345083,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 93.83064927867075,
+          "score": 93.85864803518179,
           "costPerProgramUsd": 5.15427625,
           "costBasis": "Standard list-price estimate"
         }
@@ -1591,19 +1591,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 42.52032149970175,
+          "score": 42.636012997690116,
           "costPerProgramUsd": 0.06167125,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 43.32008286024011,
+          "score": 43.35608476618349,
           "costPerProgramUsd": 0.06562375000000001,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 53.9947966729143,
+          "score": 53.88279111189404,
           "costPerProgramUsd": 0.35099375,
           "costBasis": "Standard list-price estimate"
         }
@@ -1681,19 +1681,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 54.30952512482688,
+          "score": 54.37688566278477,
           "costPerProgramUsd": 0.12786562499999998,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 65.97477694526077,
+          "score": 66.26559381057658,
           "costPerProgramUsd": 0.229063125,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 80.06365741457427,
+          "score": 80.12852107238714,
           "costPerProgramUsd": 0.7965692187500001,
           "costBasis": "Standard list-price estimate"
         }
@@ -1771,19 +1771,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 34.717155977519425,
+          "score": 34.657587518381874,
           "costPerProgramUsd": 0.07671781250000001,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 48.46396789269734,
+          "score": 48.490928144552534,
           "costPerProgramUsd": 0.09696234375000001,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 53.77839435025351,
+          "score": 53.65347864132847,
           "costPerProgramUsd": 0.38340421874999997,
           "costBasis": "Standard list-price estimate"
         }
@@ -1875,19 +1875,19 @@
       "gameBench": [
         {
           "effort": "none",
-          "score": 23.95061680178276,
+          "score": 24.023450248290278,
           "costPerProgramUsd": 0.004598475,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 42.9213226798952,
+          "score": 42.755054285484384,
           "costPerProgramUsd": 0.00631805625,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 53.70171260106834,
+          "score": 53.51655316750067,
           "costPerProgramUsd": 0.030833324999999998,
           "costBasis": "Standard list-price estimate"
         }
@@ -1972,19 +1972,19 @@
       "gameBench": [
         {
           "effort": "low",
-          "score": 57.98682152288199,
+          "score": 57.935470479014086,
           "costPerProgramUsd": 0.28860625,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "medium",
-          "score": 64.0301154779361,
+          "score": 64.06083884588777,
           "costPerProgramUsd": 0.5233875,
           "costBasis": "Standard list-price estimate"
         },
         {
           "effort": "xhigh",
-          "score": 75.00617999136287,
+          "score": 74.94139280363842,
           "costPerProgramUsd": 1.47056875,
           "costBasis": "Standard list-price estimate"
         }
